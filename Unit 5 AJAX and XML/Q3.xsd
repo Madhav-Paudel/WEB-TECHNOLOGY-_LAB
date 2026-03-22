@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Similarly write XSD for the given class.XML file . hint: complex type. Set minOccurs=1 and
+maxOccurs =3 in branch element in XSD file. -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Root element -->
+    <xs:element name="class">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="student" maxOccurs="unbounded" minOccurs="1">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="name" type="xs:string"/>
+                            <xs:element name="branch" type="xs:string" minOccurs="1" maxOccurs="3"/>
+                            <xs:element name="cgpa" type="xs:decimal"/>
+                        </xs:sequence>
+                        <!-- student attributes -->
+                        <xs:attribute name="id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

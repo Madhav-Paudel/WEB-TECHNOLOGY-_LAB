@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This is a demonstration of the DTD defined in Q2.html applied to the data from class.xml -->
+<!DOCTYPE class [
+    <!ELEMENT class (student+)>
+    <!ELEMENT student (name, branch, cgpa)>
+    <!ATTLIST student id CDATA #REQUIRED>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT branch (#PCDATA)>
+    <!ELEMENT cgpa (#PCDATA)>
+]>
+<class>
+    <student id="001">
+        <name> Subhash </name>
+        <branch> CSIT </branch>
+        <cgpa> 9.0 </cgpa>
+    </student>
+
+    <student id="003">
+        <name> Mahesh </name>
+        <branch> BCA </branch>
+        <cgpa> 8.0 </cgpa>
+    </student>
+
+    <student id="008">
+        <name> Anup </name>
+        <branch> BBM </branch>
+        <cgpa> 7.8 </cgpa>
+    </student>
+</class>

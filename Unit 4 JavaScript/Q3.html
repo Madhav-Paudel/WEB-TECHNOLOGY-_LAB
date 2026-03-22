@@ -1,0 +1,71 @@
+ <!-- Write a JS program implementing the concept of Built-in-objects (Window, String, Number,
+Boolean, Date, Math, RegExp, Form). -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Built-in Objects</title>
+</head>
+<body>
+
+    <h2>JavaScript Built-in Objects Example</h2>
+
+    <!-- Form Object -->
+    <form onsubmit="return validateForm()">
+        Name: <input type="text" id="name"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <p id="output"></p>
+
+    <script>
+        // Window Object
+        window.alert("Welcome to Built-in Objects Demo");
+
+        // String Object
+        let str = "Hello JavaScript";
+        let strLength = str.length;
+
+        // Number Object
+        let num = 25.678;
+        let fixedNum = num.toFixed(2);
+
+        // Boolean Object
+        let isTrue = Boolean(1);
+
+        // Date Object
+        let today = new Date();
+
+        // Math Object
+        let randomNum = Math.random();
+        let squareRoot = Math.sqrt(16);
+
+        // RegExp Object
+        let pattern = /JavaScript/;
+        let result = pattern.test(str);
+
+        // Display output
+        document.getElementById("output").innerHTML =
+            "String Length: " + strLength + "<br>" +
+            "Fixed Number: " + fixedNum + "<br>" +
+            "Boolean Value: " + isTrue + "<br>" +
+            "Current Date: " + today + "<br>" +
+            "Random Number: " + randomNum + "<br>" +
+            "Square Root: " + squareRoot + "<br>" +
+            "RegExp Match: " + result;
+        
+        // Form validation function
+        function validateForm() {
+            let name = document.getElementById("name").value;
+
+            if (name == "") {
+                alert("Name cannot be empty!");
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            return true;
+        }
+    </script>
+
+</body>
+</html>

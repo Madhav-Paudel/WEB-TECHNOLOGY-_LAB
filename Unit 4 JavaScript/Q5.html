@@ -1,0 +1,131 @@
+ <!-- Write a complete HTML document supported by CSS and JS to validate the form which contains
+name, email, phone number, address and country. (hint: validate all the form elements using
+JS). -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .form-box {
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Form Validation</h2>
+
+        <form onsubmit="return validateForm()">
+
+            Name:
+            <input type="text" id="name">
+            <div id="nameError" class="error"></div>
+
+            Email:
+            <input type="text" id="email">
+            <div id="emailError" class="error"></div>
+
+            Phone:
+            <input type="text" id="phone">
+            <div id="phoneError" class="error"></div>
+
+            Address:
+            <textarea id="address"></textarea>
+            <div id="addressError" class="error"></div>
+
+            Country:
+            <select id="country">
+                <option value="">Select Country</option>
+                <option value="Nepal">Nepal</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+            </select>
+            <div id="countryError" class="error"></div>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </div>
+
+    <script>
+        function validateForm() {
+
+            let valid = true;
+
+            // Get values
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let address = document.getElementById("address").value.trim();
+            let country = document.getElementById("country").value;
+
+            // Clear previous errors
+            document.getElementById("nameError").innerHTML = "";
+            document.getElementById("emailError").innerHTML = "";
+            document.getElementById("phoneError").innerHTML = "";
+            document.getElementById("addressError").innerHTML = "";
+            document.getElementById("countryError").innerHTML = "";
+
+            // Name validation
+            if (name === "") {
+                document.getElementById("nameError").innerHTML = "Name is required";
+                valid = false;
+            }
+
+            // Email validation
+            let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if (email === "") {
+                document.getElementById("emailError").innerHTML = "Email is required";
+                valid = false;
+            } else if (!emailPattern.test(email)) {
+                document.getElementById("emailError").innerHTML = "Invalid email format";
+                valid = false;
+            }
+
+            // Phone validation (10 digits)
+            let phonePattern = /^[0-9]{10}$/;
+            if (phone === "") {
+                document.getElementById("phoneError").innerHTML = "Phone is required";
+                valid = false;
+            } else if (!phonePattern.test(phone)) {
+                document.getElementById("phoneError").innerHTML = "Invalid phone number";
+                valid = false;
+            }
+
+            // Address validation
+            if (address === "") {
+                document.getElementById("addressError").innerHTML = "Address is required";
+                valid = false;
+            }
+
+            // Country validation
+            if (country === "") {
+                document.getElementById("countryError").innerHTML = "Select a country";
+                valid = false;
+            }
+
+            return valid;
+        }
+    </script>
+
+</body>
+</html>

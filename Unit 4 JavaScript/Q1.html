@@ -1,0 +1,37 @@
+<!-- Write a JS code for implementing the dialog box such as alert, confirm and prompt . Also write a
+JavaScript to multiply two numbers using prompt popup box. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dialog Box Example</title>
+</head>
+<body>  
+    <h1>Dialog Box Example</h1>
+    <button onclick="showAlert()">Show Alert</button>
+    <button onclick="showConfirm()">Show Confirm</button>
+    <button onclick="showPrompt()">Show Prompt</button>
+
+    <script>
+        function showAlert() {
+            alert("This is an alert box!");
+        }
+
+        function showConfirm() {
+            const result = confirm("Do you want to proceed?");
+            if (result) {
+                alert("You chose to proceed.");
+            } else {
+                alert("You chose to cancel.");
+            }
+        }
+
+        function showPrompt() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            const product = num1 * num2;
+            alert(`The product of ${num1} and ${num2} is ${product}.`);
+        }
+    </script>

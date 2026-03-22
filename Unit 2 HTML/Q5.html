@@ -1,0 +1,38 @@
+<!-- Write a HTML document that implements HTML Events(form elements events, keyboard events,
+mouse events), in inline approach. E.g. <button onclick="this.innerHTML = Date()">The time
+is?</button> --> 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Events Example</title>
+</head>
+<body>
+
+    <h2>Form Events</h2>
+    <form>
+        Name: 
+        <input type="text" onchange="alert('Value changed!')"><br><br>
+
+        Password: 
+        <input type="password" onfocus="this.style.background='lightblue'" 
+                               onblur="this.style.background='white'"><br><br>
+
+        <input type="submit" onclick="alert('Form Submitted!')">
+    </form>
+
+    <h2>Keyboard Events</h2>
+    <input type="text" 
+           onkeydown="alert('Key Pressed Down')" 
+           onkeyup="alert('Key Released')">
+
+    <h2>Mouse Events</h2>
+    <button onclick="this.innerHTML=Date()">Click for Time</button><br><br>
+
+    <div style="width:200px;height:100px;background-color:lightgray;"
+         onmouseover="this.style.background='yellow'"
+         onmouseout="this.style.background='lightgray'">
+        Hover over me
+    </div>
+
+</body>
+</html>

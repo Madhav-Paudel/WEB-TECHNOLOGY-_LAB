@@ -1,0 +1,46 @@
+<!-- 2. Write CSS for differentiating padding and margin concepts. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Padding vs Margin Difference</title>
+    <style>
+        body {
+            background-color: lightgray;
+        }
+
+        .container {
+            border: 2px solid black;
+            background-color: white;
+        }
+
+        .padding-box {
+            border: 2px solid blue;
+            padding: 30px;   /* space inside */
+            background-color: lightblue;
+        }
+
+        .margin-box {
+            border: 2px solid red;
+            margin: 30px;    /* space outside */
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Padding Example</h2>
+    <div class="container">
+        <div class="padding-box">
+            Padding adds space inside the border.
+        </div>
+    </div>
+
+    <h2>Margin Example</h2>
+    <div class="container">
+        <div class="margin-box">
+            Margin adds space outside the border.
+        </div>
+    </div>
+
+</body>
+</html>

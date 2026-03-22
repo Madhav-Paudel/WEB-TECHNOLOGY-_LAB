@@ -1,0 +1,33 @@
+<!-- 9. Write JSON to implement JSON.parse() and JSON.stringify() methods. -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>JSON Example</title>
+</head>
+<body>
+
+    <h2>JSON Methods</h2>
+    <p id="output"></p>
+
+    <script>
+        // JavaScript Object
+        let student = {
+            name: "Madhav",
+            age: 20,
+            course: "BSc CSIT"
+        };
+
+        // Convert Object to JSON string
+        let jsonString = JSON.stringify(student);
+
+        // Convert JSON string back to Object
+        let obj = JSON.parse(jsonString);
+
+        // Display output
+        document.getElementById("output").innerHTML =
+            "JSON String: " + jsonString + "<br>" +
+            "Parsed Object Name: " + obj.name;
+    </script>
+
+</body>
+</html>

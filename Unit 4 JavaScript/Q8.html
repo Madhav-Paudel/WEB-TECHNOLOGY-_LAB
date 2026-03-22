@@ -1,0 +1,58 @@
+<!-- 8. Write JQuery for any 5 JQuery events. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Events Example</title>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <h2>jQuery Events</h2>
+
+    <button id="clickBtn">Click Me</button><br><br>
+
+    <p id="hoverPara">Hover over me</p>
+
+    <input type="text" id="keyInput" placeholder="Press any key"><br><br>
+
+    <input type="text" id="focusInput" placeholder="Focus here"><br><br>
+
+    <form id="myForm">
+        <input type="submit" value="Submit">
+    </form>
+
+    <script>
+        $(document).ready(function(){
+
+            // 1. Click Event
+            $("#clickBtn").click(function(){
+                alert("Button Clicked");
+            });
+
+            // 2. Mouseover Event
+            $("#hoverPara").mouseover(function(){
+                $(this).css("color", "red");
+            });
+
+            // 3. Keypress Event
+            $("#keyInput").keypress(function(){
+                alert("Key Pressed");
+            });
+
+            // 4. Focus Event
+            $("#focusInput").focus(function(){
+                $(this).css("background", "lightblue");
+            });
+
+            // 5. Submit Event
+            $("#myForm").submit(function(){
+                alert("Form Submitted");
+            });
+
+        });
+    </script>
+
+</body>
+</html>

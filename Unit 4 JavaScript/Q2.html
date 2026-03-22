@@ -1,0 +1,39 @@
+<!-- 2. Write a program to implement the concept of Object oriented approach(class, object,
+constructors) in JavaScript. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OOP in JavaScript</title>
+</head>
+<body>
+
+    <h2>JavaScript OOP Example</h2>
+    <p id="output"></p>
+
+    <script>
+        // Class definition
+        class Student {
+            
+            // Constructor
+            constructor(name, age) {
+                this.name = name;
+                this.age = age;
+            }
+
+            // Method
+            display() {
+                return "Name: " + this.name + ", Age: " + this.age;
+            }
+        }
+
+        // Creating objects
+        let student1 = new Student("Madhav", 20);
+        let student2 = new Student("Ram", 22);
+
+        // Display output
+        document.getElementById("output").innerHTML =
+            student1.display() + "<br>" + student2.display();
+    </script>
+
+</body>
+</html>

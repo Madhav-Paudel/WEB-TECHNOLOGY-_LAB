@@ -1,0 +1,65 @@
+<!-- 5. Write a CSS code for CSS3 borders, Box shadows, Text Effects and Shadow in a single stylesheet. -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>CSS3 Features Example</title>
+    <style>
+        /* CSS3 Border */
+        .border-box {
+            border: 4px solid blue;
+            border-radius: 15px;   /* rounded corners */
+            padding: 20px;
+            width: 250px;
+        }
+
+        /* Box Shadow */
+        .shadow-box {
+            width: 250px;
+            padding: 20px;
+            background-color: lightgray;
+            box-shadow: 5px 5px 10px gray;
+        }
+
+        /* Text Effects */
+        .text-effect {
+            font-size: 20px;
+            color: black;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+            width: 200px;
+            border: 1px solid black;
+        }
+
+        /* Text Shadow */
+        .text-shadow {
+            font-size: 30px;
+            color: red;
+            text-shadow: 2px 2px 5px gray;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS3 Border</h2>
+    <div class="border-box">
+        This box has a rounded border.
+    </div>
+
+    <h2>Box Shadow</h2>
+    <div class="shadow-box">
+        This box has a shadow effect.
+    </div>
+
+    <h2>Text Effect</h2>
+    <div class="text-effect">
+        This is a long text that will show ellipsis when it overflows.
+    </div>
+
+    <h2>Text Shadow</h2>
+    <p class="text-shadow">
+        Shadow Text Example
+    </p>
+
+</body>
+</html>

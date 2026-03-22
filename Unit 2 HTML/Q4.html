@@ -1,0 +1,44 @@
+<!-- Write a HTML document that implements meta, audio, video and canvas tag in single document. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="HTML5 Tags Example">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Media and Canvas</title>
+</head>
+<body>
+
+    <h2>Audio Example</h2>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>Video Example</h2>
+    <video width="400" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+    <h2>Canvas Example</h2>
+    <canvas id="myCanvas" width="300" height="200" style="border:1px solid black;">
+        Your browser does not support canvas.
+    </canvas>
+
+    <script>
+        var canvas = document.getElementById("myCanvas");
+        var ctx = canvas.getContext("2d");
+
+        // Draw rectangle
+        ctx.fillStyle = "blue";
+        ctx.fillRect(50, 50, 150, 100);
+
+        // Draw text
+        ctx.fillStyle = "white";
+        ctx.font = "16px Arial";
+        ctx.fillText("Canvas Box", 70, 110);
+    </script>
+
+</body>
+</html>
